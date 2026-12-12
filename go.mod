@@ -1,9 +1,9 @@
 module github.com/minio/simdjson-go
 
-go 1.18
+go 1.25
 
 require (
-	github.com/klauspost/compress v1.15.15
+	github.com/klauspost/compress v1.20.2
 	github.com/klauspost/cpuid/v2 v2.2.3
 )
 
